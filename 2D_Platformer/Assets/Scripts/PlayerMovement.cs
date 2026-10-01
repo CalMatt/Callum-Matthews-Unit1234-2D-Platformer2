@@ -16,6 +16,7 @@ public class PlayerMovement : MonoBehaviour
     }
 
     // Update is called once per frame
+    //Player can move left and right with a and d. Player can jump with space bar.
     void Update()
     {
         float xMove = Input.GetAxisRaw("Horizontal");
