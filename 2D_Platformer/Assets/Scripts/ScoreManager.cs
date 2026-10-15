@@ -27,7 +27,7 @@ public class ScoreManager : MonoBehaviour
 
     void UpdateScoreUI()
     {
-        m_ScoreText.text = "Wolves: " + m_Score;
+        m_ScoreText.text = "Dogs: " + m_Score;
 
     }
 }
