@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 74a1b56675b33c54587bbe336943bb4b
+guid: 06d70cea8db7e5c41883298113456e26
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8501134922321054400
-    second: Minecraft Play Button 1_0
+      213: 4758235062049530749
+    second: Minecraft Settings Button_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Minecraft Play Button 1_0
+      name: Minecraft Settings Button_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 371
-        height: 75
+        width: 377
+        height: 76
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 045b26f34d6e50a80800000000000000
-      internalID: -8501134922321054400
+      spriteID: d7365472495a80240800000000000000
+      internalID: 4758235062049530749
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Minecraft Play Button 1_0: -8501134922321054400
+      Minecraft Settings Button_0: 4758235062049530749
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
