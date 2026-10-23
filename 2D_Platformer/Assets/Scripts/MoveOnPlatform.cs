@@ -6,6 +6,8 @@ public class MoveOnPlatform : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("MovingPlatform"))
         {
+            //sets the platform to parent
+            //allows player to move with the platform
             transform.SetParent(collision.transform);
 
         }
@@ -14,6 +16,7 @@ public class MoveOnPlatform : MonoBehaviour
         {
             if (collision.gameObject.CompareTag("MovingPlatform"))
             {
+                //sets parent back so player can move freely from the platform
                 transform.SetParent(null);
             }
         }

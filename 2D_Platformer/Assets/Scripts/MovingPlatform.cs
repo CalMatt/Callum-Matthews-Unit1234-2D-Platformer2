@@ -18,7 +18,7 @@ public class MovingPlatform : MonoBehaviour
 
         if (Vector3.Distance(transform.position, target) < 0.1f)
         {
-            //changes the target point
+            //changes the target point from A to B
             target = target == PointA.position ? PointB.position : PointA.position;
         }
     }
