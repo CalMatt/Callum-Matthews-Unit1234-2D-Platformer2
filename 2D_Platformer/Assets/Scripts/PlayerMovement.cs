@@ -24,6 +24,7 @@ public class PlayerMovement : MonoBehaviour
 
         m_Rigidbody2d.linearVelocity = new Vector2(xMove * m_Speed, m_Rigidbody2d.linearVelocity.y);
 
+        //if space is pressed player moves up (jumps)
         if(Input.GetKeyDown(KeyCode.Space))
         {
 

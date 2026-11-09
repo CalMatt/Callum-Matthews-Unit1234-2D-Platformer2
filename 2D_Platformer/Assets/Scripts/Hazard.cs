@@ -8,6 +8,8 @@ public class Hazard : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
+        //detects a collision
+
         if (collision.CompareTag("Player"))
         {
             PlayerHealth playerHealth = collision.GetComponent<PlayerHealth>();
