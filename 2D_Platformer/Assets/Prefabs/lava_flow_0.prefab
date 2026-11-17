@@ -152,4 +152,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9eb4e450292b5dd4988e08ccee3b56bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
-  m_Damage: 100
+  m_Damage: 1
