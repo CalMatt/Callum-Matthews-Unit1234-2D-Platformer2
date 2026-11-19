@@ -64,13 +64,13 @@ public class PlayerHealth : MonoBehaviour
         UpdateHealthUI();
     }
 
-    public void SetRespwanPosition(Vector3 newPos)
+    public void SetRespawnPosition(Vector3 newRespawnPosition)
     {
         //Set respawn position
-        m_RespawnPosition = newPos;
+        m_RespawnPosition = newRespawnPosition;
     }
 
-    IEnumerator RespawnCoroutine()
+        IEnumerator RespawnCoroutine()
     {
         //cant move while dead/respawning.
         if(m_PlayerMovement != null)

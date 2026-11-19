@@ -17,6 +17,7 @@ public class Volume : MonoBehaviour
 
     public void SetVolume(float NewVolume)
     {
+        //changes volume
         volume = NewVolume;
         Debug.Log(volume);
     }

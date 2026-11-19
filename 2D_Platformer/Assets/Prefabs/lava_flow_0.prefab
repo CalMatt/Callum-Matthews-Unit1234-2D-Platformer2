@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5750168577228212638}
   - component: {fileID: 4644176743397385703}
   - component: {fileID: 4804453858878241126}
+  - component: {fileID: -8648714690152919631}
   m_Layer: 0
   m_Name: lava_flow_0
   m_TagString: Untagged
@@ -147,9 +148,23 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 190608567726193060}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9eb4e450292b5dd4988e08ccee3b56bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
   m_Damage: 1
+--- !u!114 &-8648714690152919631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 190608567726193060}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe4dbb9f20e9ca740b64570d3f93a669, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Respawn
+  RespawnPoint: {fileID: 0}
+  Player: {fileID: 0}
